@@ -1,0 +1,8 @@
+[project]
+name = "hedgefund"
+version = "0.1.0"
+description = "Read-only 9-bot lag scanner for Hyperliquid: measures how many minutes each coin lags behind BTC. Paper only."
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "numpy>=1.26"]
+[tool.setuptools.packages.find]
+where = ["src"]
